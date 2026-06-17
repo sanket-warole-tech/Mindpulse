@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "579798494706",
+    "project_id": "mindpulse-1a0a0",
+    "storage_bucket": "mindpulse-1a0a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579798494706:android:8b07ee2c37ef0097c74f6b",
+        "android_client_info": {
+          "package_name": "com.example.mindpulse"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "579798494706-7o0mn9l30btifb4p8ns3mceh3mhisucj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mindpulse",
+            "certificate_hash": "69978ce722caf53838005d36273171af098e1c86"
+          }
+        },
+        {
+          "client_id": "579798494706-rivdomlo407dn6apojkul526cnf3eugv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQvx8LjvQw658vvigTjfp9aCEbrK7uisA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "579798494706-rivdomlo407dn6apojkul526cnf3eugv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
